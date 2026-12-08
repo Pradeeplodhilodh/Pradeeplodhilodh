@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm [Your Name] 👋
 
-<!--
-**Pradeeplodhilodh/Pradeeplodhilodh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a [your role, e.g. web developer] based in Indore, India.
 
-Here are some ideas to get you started:
+## About me
+- 🔭 Currently working on: [project name]
+- 🌱 Currently learning: [technology]
+- 💬 Ask me about: [topics]
+- 📫 Reach me at: [email or LinkedIn link]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+
+## GitHub stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+## Connect
+[LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [Twitter](https://twitter.com/YOUR_HANDLE) · [Portfolio](https://your-site.com)
