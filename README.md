@@ -1,21 +1,21 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Pradeep Lodhi 👋
 
-I'm a [your role, e.g. web developer] based in Indore, India.
 
 ## About me
-- 🔭 Currently working on: [project name]
-- 🌱 Currently learning: [technology]
-- 💬 Ask me about: [topics]
-- 📫 Reach me at: [email or LinkedIn link]
+
+- 🔭 Currently working on: AI-based College Management System
+- 🌱 Currently learning: RAG (Retrieval-Augmented Generation)
+- 💬 Ask me about: Python, MySQL, and web development
 
 ## Tech stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 
-## GitHub stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js" alt="Tech stack" />
+</p>
+
+
 
 ## Connect
-[LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [Twitter](https://twitter.com/YOUR_HANDLE) · [Portfolio](https://your-site.com)
+
+<a href="https://www.linkedin.com/in/pradeep-lodhi-42a4aa340"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pradeeplodhilodh86@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
